@@ -10,8 +10,9 @@ Here is my text.
 
 ### Heading 3
 
-Welcome to the examples2 wiki!
+![AdobeStock_123204742](https://github.com/BreanneHaas/examples2/assets/146024889/1b8da0b7-6034-44f9-862c-37feee1f0ed0)
 
+Welcome to the examples2 wiki!
 
 
 [bhaas@pavaso.com](mailto:bhaas@pavaso.com)
