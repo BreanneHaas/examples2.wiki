@@ -16,6 +16,14 @@ Here is my text.
 
 Welcome to the examples2 wiki!
 
+[bhaas@pavaso.com](mailto:bhaas@pavaso.com)
+
 #### Carry On
 
-[bhaas@pavaso.com](mailto:bhaas@pavaso.com)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=4HVqC4zEPDc">
+         <img src="https://github.com/BreanneHaas/examples2/assets/146024889/46bc6b76-1234-476d-bb4c-8c35dcb37c6a" style="width:100%;">
+      </a>
+</div>
+
