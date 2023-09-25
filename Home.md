@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My Topic Subtitle](#Carry-on)
+
 # Heading 1
 
 Here is my text.
@@ -10,9 +14,8 @@ Here is my text.
 
 ### Heading 3
 
-![AdobeStock_123204742](https://github.com/BreanneHaas/examples2/assets/146024889/1b8da0b7-6034-44f9-862c-37feee1f0ed0)
-
 Welcome to the examples2 wiki!
 
+#### Carry On
 
 [bhaas@pavaso.com](mailto:bhaas@pavaso.com)
